@@ -1,0 +1,106 @@
+
+
+h2 {
+    font-family: "Lexend Deca", sans-serif;
+}
+    body {
+        background-color: rgb(255, 215, 215);
+    }
+    
+
+    ol a {
+        color: black;
+        
+    }
+
+    ul, p {
+        color: aliceblue;
+    }
+
+    ol a:hover {
+        text-decoration: underline;
+        color: rgb(255, 0, 0);
+    }
+
+    .texto {
+        max-width: 500px;
+    }
+
+    section {
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        justify-content: space-between;
+        gap: 40px;
+        padding: 40px;
+    }
+    
+    .imagem img {
+        width: 500px;
+        height: auto;
+    }
+
+    .texto h2 {
+        font-family: "Lexend Deca", sans-serif;
+        font-size: 40px;
+        color: rgb(255, 203, 228);
+    }
+
+    .bloco1 {
+        background-color: #072d21;  
+    }
+
+    .bloco2 {
+        background-color: #a00000;  
+    }
+
+    .bloco3 {
+        background-color: #000000;  
+    }
+
+    .bloco4 {
+        background-color: #554800;  
+    }
+
+    .bloco5 {
+        background-color: #1b0059;  
+    }
+
+    .bloco6 {
+        background-color: #6e0253;  
+    }
+
+    .bloco7 {
+        background-color: #873b00;  
+    }
+
+    .bloco8 {
+        background-color: #005366;  
+    }
+
+    .bloco9 {
+        background-color: #000987;  
+    }
+
+    .bloco10 {
+        background-color: #3b0066;  
+    }
+
+
+
+
+
+
+
+    
+    .hero {
+        height: 100vh; 
+        display: flex;
+        justify-content: center; 
+        align-items: center;     
+        text-align: center;
+        font-size: 60px;
+        font-family: "Titan One", sans-serif;
+    }
+
+    
